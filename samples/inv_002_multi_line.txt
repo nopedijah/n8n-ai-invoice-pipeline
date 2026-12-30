@@ -1,0 +1,17 @@
+Fieldstone Advisory
+INVOICE   FA-9031
+Bill to: Summit Market Ltd.
+Issued: 2026-09-01     Due: 2026-10-01
+PO: B-7032
+
+Services and charges (USD)
+
+Discovery - 6 hours x $150     900.00
+Implementation - 8 hours x $175     1,400.00
+Handover - 2 hours x $125     250.00
+
+Subtotal     2,550.00
+Tax     204.00
+Total due     USD 2,754.00
+
+Terms: Net 30. Include invoice number with payment.

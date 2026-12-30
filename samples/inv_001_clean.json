@@ -1,0 +1,20 @@
+{
+  "extraction": {
+    "vendor": "Atlas Cloud Labs",
+    "invoice_number": "AC-2048",
+    "invoice_date": "2026-09-01",
+    "due_date": "2026-10-01",
+    "currency": "USD",
+    "subtotal": 480,
+    "tax": 0,
+    "total": 480,
+    "line_items": [
+      {
+        "description": "Workspace Pro - 12 seats x $40",
+        "amount": 480
+      }
+    ],
+    "confidence": 0.97
+  },
+  "expected_status": "auto_approved"
+}

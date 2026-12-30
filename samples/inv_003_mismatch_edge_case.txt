@@ -1,0 +1,16 @@
+Harbor Print Studio
+INVOICE   HP-1072
+Bill to: Summit Market Ltd.
+Issued: 2026-09-01     Due: 2026-10-01
+PO: Unspecified
+
+Services and charges (USD)
+
+Product guides - 500 x $2     1,000.00
+Priority delivery     50.00
+
+Subtotal     1,050.00
+Tax     84.00
+Total due     USD 1,234.00
+
+Terms: Net 30. Include invoice number with payment.

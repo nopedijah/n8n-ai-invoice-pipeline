@@ -1,0 +1,24 @@
+{
+  "extraction": {
+    "vendor": "Harbor Print Studio",
+    "invoice_number": "HP-1072",
+    "invoice_date": "2026-09-01",
+    "due_date": "2026-10-01",
+    "currency": "USD",
+    "subtotal": 1050,
+    "tax": 84,
+    "total": 1234,
+    "line_items": [
+      {
+        "description": "Product guides - 500 x $2",
+        "amount": 1000
+      },
+      {
+        "description": "Priority delivery",
+        "amount": 50
+      }
+    ],
+    "confidence": 0.97
+  },
+  "expected_status": "needs_review"
+}

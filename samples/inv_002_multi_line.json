@@ -1,0 +1,28 @@
+{
+  "extraction": {
+    "vendor": "Fieldstone Advisory",
+    "invoice_number": "FA-9031",
+    "invoice_date": "2026-09-01",
+    "due_date": "2026-10-01",
+    "currency": "USD",
+    "subtotal": 2550,
+    "tax": 204,
+    "total": 2754,
+    "line_items": [
+      {
+        "description": "Discovery - 6 hours x $150",
+        "amount": 900
+      },
+      {
+        "description": "Implementation - 8 hours x $175",
+        "amount": 1400
+      },
+      {
+        "description": "Handover - 2 hours x $125",
+        "amount": 250
+      }
+    ],
+    "confidence": 0.97
+  },
+  "expected_status": "auto_approved"
+}
